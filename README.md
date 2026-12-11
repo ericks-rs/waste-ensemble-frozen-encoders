@@ -1,3 +1,5 @@
+<img src="assets/banner.png" alt="When Does Ensembling Help?" width="100%">
+
 # When Does Ensembling Help? Frozen Pretrained Vision Models for Waste Image Classification
 
 [![Status: manuscript in preparation](https://img.shields.io/badge/Status-Manuscript%20in%20preparation-lightgrey)](#citation)
