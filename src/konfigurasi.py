@@ -1,11 +1,3 @@
-# -*- coding: utf-8 -*-
-"""Pengaturan bersama untuk seluruh tahap.
-
-Jalankan berurutan:
-    python 01_siapkan_data.py
-    python 02_latih_probe.py
-    python 03_analisis.py
-"""
 import os
 
 AKAR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -32,8 +24,6 @@ elif DATASET != "trashnet":
 SEED = 42
 N_FOLD = 5
 
-# Enam model pra-latih, dua wakil per paradigma, kapasitas setara 54-88 juta parameter
-# supaya perbedaan yang diukur bukan berasal dari perbedaan ukuran model.
 MODEL = {
     "convnext": ("convnext_base.fb_in22k_ft_in1k", "CNN"),
     "effnetv2": ("tf_efficientnetv2_m.in21k_ft_in1k", "CNN"),
@@ -44,6 +34,4 @@ MODEL = {
 }
 RESOLUSI = 224
 
-# Ambang deteksi duplikat. Ketat dan menuntut kedua fungsi hash sepakat, karena aturan longgar menghasilkan false-positif
-# Output, run 01_siapkan_data.py untuk perbandingan.
 AMBANG_HASH = 3

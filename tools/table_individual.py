@@ -1,10 +1,3 @@
-"""Rebuild the individual model performance table from the committed per-seed results.
-
-Values are means and sample standard deviations (ddof=1) across the five
-repetitions, in percent, rounded once with ROUND_HALF_UP.
-
-    python tools/table_individual.py
-"""
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 

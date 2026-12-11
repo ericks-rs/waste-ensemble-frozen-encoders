@@ -1,4 +1,3 @@
-"""Reopen saved artifacts and check them independently of the estimator and ensemble code."""
 from collections import Counter
 from itertools import combinations
 import numpy as np

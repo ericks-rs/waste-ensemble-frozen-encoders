@@ -1,15 +1,3 @@
-# -*- coding: utf-8 -*-
-"""Ekstrak fitur backbone frozen, lalu latih linear head 5-fold untuk tiap model.
-
-Backbone tidak dilatih. Pertanyaan laporan ini adalah apa yang sudah diketahui
-representasi pra-latih tiap paradigma, dan bila backbone ikut dilatih maka setiap
-arsitektur memerlukan resep berbeda, sehingga selisih kesalahan mencerminkan
-perbedaan resep dan bukan perbedaan paradigma. Head klasifikasi identik untuk
-seluruh model, dan pembagian fold dibaca apa adanya dari file fold yang sama.
-
-    python 02_latih_probe.py              seluruh model
-    python 02_latih_probe.py convnext     satu model saja
-"""
 import os
 import sys
 
@@ -42,14 +30,12 @@ class DatasetCitra(Dataset):
 
 
 def fitur(kunci, relpaths):
-    """Fitur ter-pool dari backbone beku. Dihitung sekali lalu disimpan."""
     simpan = os.path.join(FITUR, f"{kunci}.npy")
     if os.path.exists(simpan):
         return np.load(simpan)
     import timm
     nama = MODEL[kunci][0]
     try:
-        # sebagian ViT resolusi bawaannya bukan 224, position embedding diinterpolasi
         model = timm.create_model(nama, pretrained=True, num_classes=0,
                                   img_size=RESOLUSI).to(DEV).eval()
     except TypeError:
@@ -113,7 +99,6 @@ def latih_head(xt, yt, jumlah_epoch, validasi=None):
 
 
 def probe(X, y, fold):
-    """Pilih epoch pada fold internal, lalu latih ulang pada empat fold luar."""
     folds = np.unique(fold)
     oof = np.full((len(y), len(KELAS)), np.nan, np.float32)
     catatan = []

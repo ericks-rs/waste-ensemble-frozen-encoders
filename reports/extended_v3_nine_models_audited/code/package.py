@@ -1,4 +1,3 @@
-"""Separate raw study results, trained heads and frozen features for download."""
 import shutil
 import zipfile
 import pandas as pd

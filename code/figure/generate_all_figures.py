@@ -1,4 +1,3 @@
-"""Run with Python from any directory within the WasteColorEnsemble project checkout."""
 import importlib
 from common import *
 from captions import FIGURES
@@ -20,7 +19,6 @@ def main():
         assert abs(dpi-600)<.1 and abs(w/600-W)<.002
         with Image.open(OUT/'preview'/(stem+'.png')) as im:im.verify()
         tree=ET.parse(prefix.with_suffix('.svg'));assert tree.getroot().tag.endswith('svg')
-        # Verify TrueType font programs using the exported PDF bytes.
         pdf=prefix.with_suffix('.pdf').read_bytes()
         if b'/FontFile2' not in pdf or b'/Subtype /Type3' in pdf:raise ValueError(stem+' Font embedding')
         if shutil.which('pdffonts'):

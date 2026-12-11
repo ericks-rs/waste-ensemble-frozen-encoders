@@ -1,4 +1,3 @@
-"""Reconstruct every inner comparison, set of weights, and outer aggregate from saved fold predictions."""
 import numpy as np
 import pandas as pd
 from scipy.special import softmax

@@ -1,4 +1,3 @@
-"""Freeze only a fully verified study, and list all immutable scientific inputs and products."""
 from datetime import datetime,timezone
 import shutil
 import numpy as np

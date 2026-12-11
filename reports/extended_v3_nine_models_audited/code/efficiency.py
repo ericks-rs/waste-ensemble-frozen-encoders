@@ -40,7 +40,6 @@ def main():
             a['pareto_accuracy_latency']=not any(b['accuracy']>=a['accuracy'] and b['median_ms']<=a['median_ms'] and (b['accuracy']>a['accuracy'] or b['median_ms']<a['median_ms']) for b in local)
         agg.extend(local)
     pd.DataFrame(agg).to_csv(OUT/'measured_pareto.csv',index=False)
-    # Recreate the cached reference for each label mismatch at the original extraction batch size.
     bad=audit[audit.live!=audit.reference].drop_duplicates(['dataset','row','label','method'])
     cases=[]
     for r in bad.itertuples():

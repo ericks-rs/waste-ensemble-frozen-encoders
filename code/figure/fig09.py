@@ -1,7 +1,7 @@
 from common import *
 
 STEM='Fig09_Accuracy_Efficiency_Tradeoff'
-STAGE='fixed_input'  # model execution: encoders, heads and aggregation from a GPU-resident input tensor
+STAGE='fixed_input'
 def make():
     fixed=read('measured_pareto.csv');models=names();all9=full();hist='siglip2+dinov3'
     latency=read('latency_summary.csv');performance=read('performance_summary.csv')
@@ -19,7 +19,6 @@ def make():
                                 end_to_end_ms=r.median_ms,peak_mib=r.peak_mib))
     data=pd.DataFrame(source_rows);datafile(STEM,data)
     fig,axes=figure(1,2,height=3.0,sharey=True,sharex=True)
-    # values printed in Table X (model execution) and Table VI (accuracy)
     numbers=[[(96.41,6.73),(96.89,11.53),(96.76,69.92)],[(94.28,6.89),(95.65,11.60),(96.34,69.25)]]
     for i,(ds,ax) in enumerate(zip(DS,axes)):
         q=data[data.dataset==ds].set_index('config');assert len(q)==15 and all(m in q.index for m in models)

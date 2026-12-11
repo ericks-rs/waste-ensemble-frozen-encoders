@@ -1,4 +1,3 @@
-"""Order and short objective of each figure. Full captions are in the published article."""
 FIGURES = [
 ('fig01', 'Dataset acquisition conditions', 'Dataset acquisition conditions.'),
 ('fig02', 'Isolation of training and test information', 'Isolation of training and test information.'),

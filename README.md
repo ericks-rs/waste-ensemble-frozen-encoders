@@ -60,6 +60,7 @@ The layout mirrors the original project, so the pipeline scripts run without pat
 ├── code/figure/                            # paper figures (fig01.py ... figS07.py)
 ├── tools/
 │   ├── verify_release.py                   # check committed release files against the ledger
+│   ├── stripped_code.csv                   # ledger and committed hashes of the eleven edited scripts
 │   ├── table_individual.py                 # rebuild the individual-model table from the CSVs
 │   └── fetch_checkpoints.py                # download the nine checkpoints and check SHA-256
 ├── requirements.txt
@@ -73,11 +74,11 @@ The per-seed folders keep the fold manifests, every reported class decision (`pr
 
 Built and run on Windows 11 with one NVIDIA GeForce RTX 5080 Laptop GPU (Blackwell, sm_120, 16 GB), Python 3.10.20, PyTorch 2.8.0 + CUDA 12.8.
 
+The versions of torch, torchvision, timm, NumPy, SciPy, scikit-learn and Pillow in `requirements.txt` are the ones recorded in `experiment_config.json` at run time. pandas, Matplotlib, ImageHash, safetensors and huggingface_hub are the versions installed in the same conda environment, which the run record does not list. Install the CUDA 12.8 build of torch and torchvision first (RTX 50-series GPUs need it), then the rest:
+
 ```bash
 conda create -n wastecolorensemble python=3.10
 conda activate wastecolorensemble
-
-# GPU build first (RTX 50-series / Blackwell needs the cu128 wheels):
 pip install torch==2.8.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cu128
 pip install -r requirements.txt
 ```
@@ -113,21 +114,29 @@ python tools/verify_release.py
 
 This checks the seal of `freeze_manifest.csv` against `FREEZE.json`, then checks the size and SHA-256 of every committed release file. Ledger entries for files that are only in the full release are counted as not included.
 
+Comments and docstrings were removed from the code in this repository. Eleven of the sealed release scripts had comments, so their bytes no longer match the ledger. `tools/stripped_code.csv` lists each of them with the SHA-256 from the ledger and the SHA-256 of the committed file. Before committing, we parsed every edited file and the sealed original and confirmed that both give the same Python syntax tree, so the code that runs is unchanged.
+
 ## Reproducing the results
 
 ### Tables and figures from the committed results (no GPU, no images needed)
 
-```bash
-# Individual model performance table, means and sample SD over five seeds
-python tools/table_individual.py
+The individual model performance table, with means and sample SD over five seeds:
 
-# All result tables as Markdown (writes publication_ready_tables.md and research_findings.md
-# into the release folder). Run it from the release folder.
+```bash
+python tools/table_individual.py
+```
+
+All result tables as Markdown. `report.py` runs from the release folder and writes `publication_ready_tables.md` and `research_findings.md` there:
+
+```bash
 cd reports/extended_v3_nine_models_audited
 python code/report.py
 cd ../..
+```
 
-# All figures (PDF, SVG, 600 dpi PNG) into figures/, with the plotted values in figures/source_data/
+All figures (PDF, SVG and 600 dpi PNG) into `figures/`, with the plotted values in `figures/source_data/`:
+
+```bash
 python code/figure/generate_all_figures.py
 ```
 

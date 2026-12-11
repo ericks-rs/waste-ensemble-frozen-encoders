@@ -1,4 +1,3 @@
-"""Batch-one deployment measurements, from JPEG bytes in RAM to a class on the host."""
 import gc
 import io
 import time

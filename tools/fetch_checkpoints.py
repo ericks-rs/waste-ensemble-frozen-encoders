@@ -1,11 +1,3 @@
-"""Download the nine timm checkpoints into the standard Hugging Face cache and check their SHA-256.
-
-The feature extractor (reports/<run>/code/features.py) looks for each checkpoint in
-~/.cache/huggingface/hub first, then in reports/<run>/weights/<model key>/model.safetensors.
-run.ps1 sets HF_HUB_OFFLINE=1, so the checkpoints must be present before the run.
-
-    python tools/fetch_checkpoints.py
-"""
 import csv
 import hashlib
 from pathlib import Path

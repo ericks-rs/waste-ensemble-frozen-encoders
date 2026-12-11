@@ -1,4 +1,3 @@
-"""Render manuscript tables and Indonesian findings from the verified v3 CSVs."""
 import numpy as np
 import pandas as pd
 from settings import *

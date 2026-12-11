@@ -1,4 +1,3 @@
-"""Evaluate complete repeat partitions and skip only previously completed evaluations."""
 import time
 from evaluate import run
 from settings import *

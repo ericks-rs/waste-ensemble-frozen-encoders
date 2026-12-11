@@ -1,4 +1,3 @@
-"""Rank accuracy gains by integer errors corrected. Canonicalize printed diversity before averaging."""
 import numpy as np
 import pandas as pd
 from scipy.stats import spearmanr

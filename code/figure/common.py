@@ -1,4 +1,3 @@
-"""IEEE-sized rendering and verified read-only access to the audited study."""
 import hashlib
 import json
 import math

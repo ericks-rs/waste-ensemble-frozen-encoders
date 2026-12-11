@@ -1,4 +1,3 @@
-"""Carry forward the seven comparisons from v2 with the final nine-member full ensemble."""
 import numpy as np
 import pandas as pd
 from scipy.stats import binomtest

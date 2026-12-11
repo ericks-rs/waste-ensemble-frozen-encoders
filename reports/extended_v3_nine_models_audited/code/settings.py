@@ -9,7 +9,6 @@ OUT = Path(__file__).resolve().parents[1]
 ROOT = OUT.parents[1]
 SEEDS = list(range(42,47))
 DATASETS = ['trashnet','realwaste']
-# name, checkpoint, pretraining paradigm, morphology, architecture family, source corpus
 MODELS = {
  'convnext': ('convnext_base.fb_in22k_ft_in1k','supervised','CNN','ConvNeXt','ImageNet-22k to ImageNet-1k'),
  'effnetv2': ('tf_efficientnetv2_m.in21k_ft_in1k','supervised','CNN','EfficientNetV2','ImageNet-21k to ImageNet-1k'),

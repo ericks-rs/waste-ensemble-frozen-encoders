@@ -3,7 +3,6 @@ from common import *
 STEM='Fig01_Dataset_Characteristics'
 def make():
     master=read('image_manifest.csv')
-    # Rank paths independently inside each dataset/class with a fixed hash salt.
     master['rank_key']=[hashlib.sha256(f'WCE-Fig01-v1|{d}|{p}'.encode()).hexdigest() for d,p in zip(master.dataset,master.relpath)]
     selected=master.sort_values(['dataset','label','rank_key']).groupby(['dataset','label']).head(2)
     assert len(selected)==30 and selected.groupby('dataset').size().to_dict()=={'trashnet':12,'realwaste':18}
