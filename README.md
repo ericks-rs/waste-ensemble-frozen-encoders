@@ -1,5 +1,17 @@
 # When Does Ensembling Help? Frozen Pretrained Vision Models for Waste Image Classification
 
+[![Status: submitted to IEEE Access](https://img.shields.io/badge/Status-Submitted%20to%20IEEE%20Access-lightgrey)](#citation)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+[![Python 3.10](https://img.shields.io/badge/Python-3.10-3776AB)](requirements.txt)
+[![PyTorch 2.8.0](https://img.shields.io/badge/PyTorch-2.8.0-EE4C2C)](requirements.txt)
+
+**Authors**<br>
+![Astie Darmayantie](https://img.shields.io/badge/Astie%20Darmayantie-5C2D91)<br>
+![Ericks Rachmat Swedia](https://img.shields.io/badge/Ericks%20Rachmat%20Swedia-5C2D91)<br>
+![Guntur Eka Saputra](https://img.shields.io/badge/Guntur%20Eka%20Saputra-5C2D91)<br>
+![Maulana Mujahidin](https://img.shields.io/badge/Maulana%20Mujahidin-5C2D91)<br>
+![Nani Mintarsih](https://img.shields.io/badge/Nani%20Mintarsih-5C2D91)
+
 Reproducibility code for the paper **"When Does Ensembling Help? An Empirical Study of Frozen Pretrained Vision Models for Waste Image Classification"** (submitted to IEEE Access).
 
 This repository contains the code, configurations, random seeds, per-seed results, and analysis scripts that reproduce every table and figure in the paper. The images (TrashNet and RealWaste), the nine pretrained checkpoints, the cached feature arrays, and the trained classification heads are not tracked here. See [Datasets](#datasets) and [Checkpoints](#checkpoints).
