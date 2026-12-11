@@ -1,0 +1,28 @@
+row,image,live,reference,max_abs_prob
+938,Glass/Glass_159.jpg,2,2,0.00019073486328125
+2415,Miscellaneous Trash/Miscellaneous Trash_4.jpg,4,4,3.2395124435424805e-05
+4099,Textile Trash/Textile Trash_190.jpg,4,4,0.0011110156774520874
+5,Cardboard/Cardboard_103.jpg,4,4,0.00019800662994384766
+1450,Metal/Metal_241.jpg,3,3,1.634843647480011e-05
+4024,Textile Trash/Textile Trash_122.jpg,7,7,0.00020074844360351562
+4461,Vegetation/Vegetation_23.jpg,8,8,4.5299530029296875e-06
+2804,Paper/Paper_303.jpg,5,5,1.1920928955078125e-06
+0,Cardboard/Cardboard_1.jpg,0,0,0.0005329102277755737
+3335,Plastic/Plastic_331.jpg,6,6,0.0008387565612792969
+2764,Paper/Paper_268.jpg,5,5,1.1206138879060745e-06
+4551,Vegetation/Vegetation_310.jpg,8,8,1.1920928955078125e-07
+3885,Plastic/Plastic_827.jpg,6,6,0.0008712559938430786
+4106,Textile Trash/Textile Trash_197.jpg,4,4,0.0006662905216217041
+170,Cardboard/Cardboard_252.jpg,0,0,4.857778549194336e-05
+1087,Glass/Glass_293.jpg,2,2,1.2257136404514313e-05
+2666,Paper/Paper_18.jpg,5,5,4.76837158203125e-07
+2517,Miscellaneous Trash/Miscellaneous Trash_491.jpg,3,3,0.00027763843536376953
+2499,Miscellaneous Trash/Miscellaneous Trash_475.jpg,4,4,2.866983413696289e-05
+996,Glass/Glass_210.jpg,2,2,3.230571746826172e-05
+871,Food Organics/Food Organics_99.jpg,1,1,0.00018936395645141602
+4480,Vegetation/Vegetation_247.jpg,1,1,0.0013131499290466309
+1641,Metal/Metal_413.jpg,3,3,5.602836608886719e-06
+1335,Metal/Metal_138.jpg,3,3,0.00010025501251220703
+688,Food Organics/Food Organics_303.jpg,1,1,6.347894668579102e-05
+3125,Plastic/Plastic_142.jpg,6,6,7.730722427368164e-05
+816,Food Organics/Food Organics_49.jpg,1,1,1.3036878954153508e-07

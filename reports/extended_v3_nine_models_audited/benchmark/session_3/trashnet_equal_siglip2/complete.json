@@ -1,0 +1,19 @@
+{
+  "dataset": "trashnet",
+  "members": [
+    "siglip2"
+  ],
+  "method": "equal",
+  "label": "siglip2",
+  "session": 3,
+  "order": 18,
+  "params": 92890374,
+  "heads": 6150,
+  "peak_bytes": 390872064,
+  "resident_bytes": 380087808,
+  "stack_parameters": 0,
+  "telemetry_before": "NVIDIA GeForce RTX 5080 Laptop GPU, 610.47, 65, 232 MHz, P4",
+  "telemetry_after": "NVIDIA GeForce RTX 5080 Laptop GPU, 610.47, 68, 2685 MHz, P0",
+  "matching": 18,
+  "checked": 18
+}

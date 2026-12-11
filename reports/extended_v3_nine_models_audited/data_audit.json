@@ -1,0 +1,29 @@
+{
+  "sources": {
+    "trashnet": {
+      "source_manifest": "574aec3488fd4e4996e1ec66ca2bf627d749c6517f8de87cea03a36000de40f7",
+      "images": 2527,
+      "classes": 6
+    },
+    "realwaste": {
+      "source_manifest": "7bcfc824b665c9ce70c0554951ce4270d52f398c1252d6eee054cd579cf3dcc5",
+      "images": 4752,
+      "classes": 9
+    }
+  },
+  "counts": {
+    "trashnet": {
+      "images": 2527,
+      "groups": 2517
+    },
+    "realwaste": {
+      "images": 4752,
+      "groups": 4752
+    }
+  },
+  "compared_pairs": 26488281,
+  "candidates": 10,
+  "exact_pairs": 3,
+  "cross_dataset": 0,
+  "corrupt_images": 0
+}

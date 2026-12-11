@@ -1,0 +1,16 @@
+outer,policy,members,inner_errors,inner_n
+0,nested_single,dinov3,76,2022
+0,nested_pair,dinov2+dinov3,64,2022
+0,nested_subset,clip+openclipconv+dinov2+dinov3+dinov3conv,61,2022
+1,nested_single,dinov3,76,2020
+1,nested_pair,siglip2+dinov3,71,2020
+1,nested_subset,effnetv2+siglip2+openclipconv+dinov2+dinov3,67,2020
+2,nested_single,dinov3,79,2023
+2,nested_pair,dinov2+dinov3,71,2023
+2,nested_subset,openclipconv+dinov3+dinov3conv,63,2023
+3,nested_single,dinov3,82,2024
+3,nested_pair,siglip2+dinov3,68,2024
+3,nested_subset,siglip2+dinov2+dinov3,64,2024
+4,nested_single,dinov3,75,2019
+4,nested_pair,siglip2+dinov3,61,2019
+4,nested_subset,siglip2+dinov3,61,2019

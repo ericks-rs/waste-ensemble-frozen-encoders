@@ -1,0 +1,9 @@
+reference,candidate,corrected,introduced,both_correct,both_wrong,delta_pp,relative_error_reduction,p_exact,p_holm
+nested_single,nested_pair,33,15,2419,60,0.7123070834982193,0.1935483870967742,0.01328328156224501,0.10032761096954346
+nested_pair,nested_subset,14,17,2435,61,-0.1187178472497032,-0.04,0.720100131817162,1.0
+nested_pair,convnext+effnetv2+deit3+clip+siglip2+openclipconv+dinov2+dinov3+dinov3conv,21,31,2421,54,-0.3957261574990107,-0.13333333333333333,0.21160856876151612,1.0
+nested_subset,convnext+effnetv2+deit3+clip+siglip2+openclipconv+dinov2+dinov3+dinov3conv,15,22,2427,63,-0.2770083102493075,-0.08974358974358974,0.3240086000878364,1.0
+nested_single,convnext+effnetv2+deit3+clip+siglip2+openclipconv+dinov2+dinov3+dinov3conv,41,33,2401,52,0.31658092599920856,0.08602150537634409,0.4159851975073046,1.0
+nested_pair,siglip2+dinov3,11,19,2433,64,-0.31658092599920856,-0.10666666666666667,0.20048842206597334,1.0
+convnext+effnetv2+deit3+clip+siglip2+openclipconv+dinov2+dinov3+dinov3conv,weighted__full,2,0,2442,83,0.07914523149980214,0.023529411764705882,0.5,1.0
+convnext+effnetv2+deit3+clip+siglip2+openclipconv+dinov2+dinov3+dinov3conv,stacking__full,21,7,2435,64,0.554016620498615,0.16470588235294117,0.012540951371192932,0.10032761096954346

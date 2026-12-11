@@ -1,0 +1,11 @@
+left_id,right_id,dataset_a,image_a,dataset_b,image_b,dhash_distance,phash_distance,exact
+56,291,trashnet,cardboard/cardboard15.jpg,trashnet,cardboard/cardboard361.jpg,3,2,False
+318,373,trashnet,cardboard/cardboard386.jpg,trashnet,cardboard/cardboard72.jpg,3,2,False
+421,1305,trashnet,glass/glass115.jpg,trashnet,metal/metal91.jpg,0,0,True
+488,1967,trashnet,glass/glass176.jpg,trashnet,plastic/plastic152.jpg,0,0,True
+724,2167,trashnet,glass/glass389.jpg,trashnet,plastic/plastic332.jpg,0,0,True
+1367,1907,trashnet,paper/paper147.jpg,trashnet,paper/paper99.jpg,2,2,False
+1409,1637,trashnet,paper/paper185.jpg,trashnet,paper/paper390.jpg,1,2,False
+1543,1546,trashnet,paper/paper305.jpg,trashnet,paper/paper308.jpg,1,0,False
+1713,1721,trashnet,paper/paper459.jpg,trashnet,paper/paper466.jpg,2,2,False
+1784,1797,trashnet,paper/paper522.jpg,trashnet,paper/paper534.jpg,2,2,False

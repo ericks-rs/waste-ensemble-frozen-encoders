@@ -1,0 +1,19 @@
+{
+  "dataset": "trashnet",
+  "members": [
+    "deit3"
+  ],
+  "method": "equal",
+  "label": "deit3",
+  "session": 2,
+  "order": 31,
+  "params": 85822470,
+  "heads": 6150,
+  "peak_bytes": 362614272,
+  "resident_bytes": 351816192,
+  "stack_parameters": 0,
+  "telemetry_before": "NVIDIA GeForce RTX 5080 Laptop GPU, 610.47, 60, 232 MHz, P4",
+  "telemetry_after": "NVIDIA GeForce RTX 5080 Laptop GPU, 610.47, 66, 2692 MHz, P0",
+  "matching": 18,
+  "checked": 18
+}

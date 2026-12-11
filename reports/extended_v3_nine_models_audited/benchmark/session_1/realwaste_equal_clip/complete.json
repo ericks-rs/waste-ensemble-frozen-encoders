@@ -1,0 +1,19 @@
+{
+  "dataset": "realwaste",
+  "members": [
+    "clip"
+  ],
+  "method": "equal",
+  "label": "clip",
+  "session": 1,
+  "order": 13,
+  "params": 85807881,
+  "heads": 8457,
+  "peak_bytes": 363609088,
+  "resident_bytes": 352413184,
+  "stack_parameters": 0,
+  "telemetry_before": "NVIDIA GeForce RTX 5080 Laptop GPU, 610.47, 58, 285 MHz, P4",
+  "telemetry_after": "NVIDIA GeForce RTX 5080 Laptop GPU, 610.47, 67, 2662 MHz, P2",
+  "matching": 27,
+  "checked": 27
+}

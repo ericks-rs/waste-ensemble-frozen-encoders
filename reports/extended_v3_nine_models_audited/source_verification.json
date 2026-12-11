@@ -1,0 +1,16 @@
+[
+  {
+    "dataset": "trashnet",
+    "distribution": "dataset-original.zip",
+    "source_sha256": "4e46374d6da507b3ac5934a0e7769c21235d9ed0e2329da72ca847f866e5f706",
+    "expected": 2527,
+    "verified": 2527
+  },
+  {
+    "dataset": "realwaste",
+    "distribution": "RealWaste.zip",
+    "source_sha256": "1ede08b32358ee62065bcc1c8cb47a2ece04e8dff5b1fb53342bb8750895b2f3",
+    "expected": 4752,
+    "verified": 4752
+  }
+]

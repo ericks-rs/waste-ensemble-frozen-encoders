@@ -1,0 +1,9 @@
+{
+  "status": "frozen",
+  "utc": "2026-12-06T14:51:16.290872+00:00",
+  "files": 5749,
+  "manifest_sha256": "e6555804a1f9719ef73d0f0d801a3e24a53afb97cdb31149a54c697e0c810864",
+  "parent_release_manifest_sha256": "c9b2bc1c3a6e7c4b41875f859eb55c7052d5b88b73ea657f87e523ed8679b3e2",
+  "external_inputs": "external_input_hashes.csv",
+  "audit": "../v3_independent_audit/FINAL_VERIFICATION.json"
+}

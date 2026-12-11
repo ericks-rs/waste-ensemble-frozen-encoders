@@ -1,0 +1,136 @@
+{
+  "design": "Nine frozen encoders. Six-model archives are exploratory. All results are retrospective.",
+  "models": {
+    "convnext": {
+      "timm_id": "convnext_base.fb_in22k_ft_in1k",
+      "pretraining": "supervised",
+      "morphology": "CNN",
+      "family": "ConvNeXt",
+      "training_data": "ImageNet-22k to ImageNet-1k"
+    },
+    "effnetv2": {
+      "timm_id": "tf_efficientnetv2_m.in21k_ft_in1k",
+      "pretraining": "supervised",
+      "morphology": "CNN",
+      "family": "EfficientNetV2",
+      "training_data": "ImageNet-21k to ImageNet-1k"
+    },
+    "deit3": {
+      "timm_id": "deit3_base_patch16_224.fb_in22k_ft_in1k",
+      "pretraining": "supervised",
+      "morphology": "ViT",
+      "family": "ViT",
+      "training_data": "ImageNet-22k to ImageNet-1k"
+    },
+    "clip": {
+      "timm_id": "vit_base_patch16_clip_224.openai",
+      "pretraining": "image-text",
+      "morphology": "ViT",
+      "family": "ViT",
+      "training_data": "OpenAI WIT 400M"
+    },
+    "siglip2": {
+      "timm_id": "vit_base_patch16_siglip_224.v2_webli",
+      "pretraining": "image-text",
+      "morphology": "ViT",
+      "family": "ViT",
+      "training_data": "WebLI"
+    },
+    "openclipconv": {
+      "timm_id": "convnext_base.clip_laion2b",
+      "pretraining": "image-text",
+      "morphology": "CNN",
+      "family": "ConvNeXt",
+      "training_data": "LAION-2B English"
+    },
+    "dinov2": {
+      "timm_id": "vit_base_patch14_dinov2.lvd142m",
+      "pretraining": "self-supervised",
+      "morphology": "ViT",
+      "family": "ViT",
+      "training_data": "LVD-142M"
+    },
+    "dinov3": {
+      "timm_id": "vit_base_patch16_dinov3.lvd1689m",
+      "pretraining": "self-supervised",
+      "morphology": "ViT",
+      "family": "ViT",
+      "training_data": "LVD-1689M"
+    },
+    "dinov3conv": {
+      "timm_id": "convnext_base.dinov3_lvd1689m",
+      "pretraining": "self-supervised",
+      "morphology": "CNN",
+      "family": "ConvNeXt",
+      "training_data": "LVD-1689M"
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "datasets": [
+    "trashnet",
+    "realwaste"
+  ],
+  "outer_folds": 5,
+  "inner_folds_per_outer": 4,
+  "duplicates": "Global connected components of file or decoded RGB SHA-256 identity or both 64-bit dHash and pHash distances at most three. All class labels retained.",
+  "folds": "Build shuffled StratifiedGroupKFold from scratch separately for each dataset and seed. Same manifest for every encoder. Inner partitions rotate through the four outer-training folds.",
+  "input": "All images opened in RGB. Controlled 224x224 bilinear resize and antialias, no crop; checkpoint-specific means and SD. Native transforms recorded separately. Image-only pooled outputs; remove classification heads. Autocast FP16, FP32 cache.",
+  "head": {
+    "module": "LayerNorm -> Linear",
+    "scaling": "fit mean and population standard deviation + 1e-6 on training partition",
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "wd": 0.0001,
+    "batch": 128,
+    "max_epochs": 60,
+    "schedule": "CosineAnnealingLR(T_max=60)",
+    "patience": 8,
+    "selection": "first best validation macro-F1",
+    "refit": "fresh initialization; selected epochs on all permitted training rows"
+  },
+  "equal_subsets": 511,
+  "pairs": {
+    "within": 9,
+    "cross": 27,
+    "architecture": {
+      "CNN vs CNN": 6,
+      "CNN vs ViT": 20,
+      "ViT vs ViT": 10
+    }
+  },
+  "selection": "Minimize integer errors on inner OOF, ties smaller size then lexicographically sorted model keys. Reassess all nine. Outer scores are descriptive unless evaluating an inner-selected policy.",
+  "historical_pair": "siglip2+dinov3 originally selected on TrashNet; previous RealWaste outcomes known.",
+  "learned_aggregation": "Historical pair, full pool, inner-selected pair and inner-selected subset. Weights proportional to inner OOF single macro-F1. Multinomial logistic regression C=1, lbfgs on inner OOF vectors.",
+  "stats": "Within each dataset and repeat compute predefined eight paired two-sided exact McNemar contrasts, Holm within family. Individual images with duplicate dependence and dependence induced by CV limit inferences. Across repeats report sample SD, never pool repeats as independent.",
+  "software": {
+    "python": "3.10.20",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8",
+    "timm": "1.0.27",
+    "numpy": "2.2.6",
+    "scikit_learn": "1.7.2",
+    "scipy": "1.15.3",
+    "torchvision": "0.23.0+cu128",
+    "pillow": "12.2.0",
+    "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU"
+  },
+  "provenance": {
+    "trashnet": "https://github.com/garythung/trashnet",
+    "realwaste": "https://doi.org/10.24432/C5SS4G",
+    "deit3": "https://huggingface.co/timm/deit3_base_patch16_224.fb_in22k_ft_in1k",
+    "openclipconv": "https://huggingface.co/timm/convnext_base.clip_laion2b",
+    "openclip_original": "https://huggingface.co/laion/CLIP-convnext_base_w-laion2B-s13B-b82K",
+    "dinov3conv": "https://huggingface.co/timm/convnext_base.dinov3_lvd1689m",
+    "dinov3conv_original": "https://huggingface.co/facebook/dinov3-convnext-base-pretrain-lvd1689m"
+  },
+  "historical_directories": {
+    "../extended_v1": "preliminary, retain in place",
+    "../extended_v2": "preliminary, retain in place"
+  }
+}

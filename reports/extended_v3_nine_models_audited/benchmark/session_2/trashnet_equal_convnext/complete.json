@@ -1,0 +1,19 @@
+{
+  "dataset": "trashnet",
+  "members": [
+    "convnext"
+  ],
+  "method": "equal",
+  "label": "convnext",
+  "session": 2,
+  "order": 4,
+  "params": 87574662,
+  "heads": 8198,
+  "peak_bytes": 372868096,
+  "resident_bytes": 358827008,
+  "stack_parameters": 0,
+  "telemetry_before": "NVIDIA GeForce RTX 5080 Laptop GPU, 610.47, 63, 232 MHz, P4",
+  "telemetry_after": "NVIDIA GeForce RTX 5080 Laptop GPU, 610.47, 66, 2790 MHz, P0",
+  "matching": 18,
+  "checked": 18
+}

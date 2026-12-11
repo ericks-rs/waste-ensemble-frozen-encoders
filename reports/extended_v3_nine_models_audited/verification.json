@@ -1,0 +1,187 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "check": "Candidate edges in same component",
+      "expected": 1,
+      "observed": 1,
+      "status": "PASS",
+      "detail": "10 edges"
+    },
+    {
+      "check": "No decoded-identical pixels or identical files have split groups",
+      "expected": 2,
+      "observed": "2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "manifests",
+      "expected": 10,
+      "observed": 10,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "feature_files",
+      "expected": 18,
+      "observed": 18,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "verified_outer_blocks",
+      "expected": 450,
+      "observed": 450,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "verified_heads",
+      "expected": 2250,
+      "observed": 2250,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "outer_coverage",
+      "expected": 90,
+      "observed": 90,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "complete_evaluations",
+      "expected": 10,
+      "observed": 10,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "verified_metrics",
+      "expected": 5220,
+      "observed": 5220,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "selected_policies",
+      "expected": 150,
+      "observed": 150,
+      "status": "PASS",
+      "detail": "Independent reconstruction from saved partitions and parameters."
+    },
+    {
+      "check": "inner_candidate_scores",
+      "expected": 25550,
+      "observed": 25550,
+      "status": "PASS",
+      "detail": "Independent reconstruction from saved partitions and parameters."
+    },
+    {
+      "check": "learned_aggregates",
+      "expected": 400,
+      "observed": 400,
+      "status": "PASS",
+      "detail": "Independent reconstruction from saved partitions and parameters."
+    },
+    {
+      "check": "correlations",
+      "expected": 80,
+      "observed": 80,
+      "status": "PASS",
+      "detail": "Independent reconstruction from saved partitions and parameters."
+    },
+    {
+      "check": "feature_weights",
+      "expected": 9,
+      "observed": 9,
+      "status": "PASS",
+      "detail": "Independent reconstruction from saved partitions and parameters."
+    },
+    {
+      "check": "pair_rows",
+      "expected": 360,
+      "observed": 360,
+      "status": "PASS",
+      "detail": "Recomputed from saved per-image class decisions."
+    },
+    {
+      "check": "marginal_rows",
+      "expected": 22950,
+      "observed": 22950,
+      "status": "PASS",
+      "detail": "Recomputed from saved per-image class decisions."
+    },
+    {
+      "check": "transfer_vectors",
+      "expected": 30,
+      "observed": 30,
+      "status": "PASS",
+      "detail": "Recomputed from saved per-image class decisions."
+    },
+    {
+      "check": "persistent_images",
+      "expected": 7279,
+      "observed": 7279,
+      "status": "PASS",
+      "detail": "Recomputed from saved per-image class decisions."
+    },
+    {
+      "check": "source_image_bytes",
+      "expected": 7279,
+      "observed": 7279,
+      "status": "PASS",
+      "detail": "Every file compared against the corresponding local distribution archive and the master manifest."
+    },
+    {
+      "check": "retraining_reproductions",
+      "expected": 2,
+      "observed": 2,
+      "status": "PASS",
+      "detail": "Selection epoch and refit probabilities independently reproduced from features."
+    },
+    {
+      "check": "benchmark_session_blocks",
+      "expected": 102,
+      "observed": 102,
+      "status": "PASS",
+      "detail": "Three independent sessions, 34 configurations per session."
+    },
+    {
+      "check": "raw_stage_timings",
+      "expected": 81600,
+      "observed": 81600,
+      "status": "PASS",
+      "detail": "Eight separately measured stages with 100 timed calls per block and stage."
+    },
+    {
+      "check": "compatible_original_batch_replays",
+      "expected": 1,
+      "observed": 1,
+      "status": "PASS",
+      "detail": "Cases include all unique observed live label mismatches."
+    },
+    {
+      "check": "mean_and_sample_sd",
+      "expected": 1044,
+      "observed": 1044,
+      "status": "PASS",
+      "detail": "Four summary metrics per dataset and configuration."
+    },
+    {
+      "check": "printed_main_table_cells",
+      "expected": 64,
+      "observed": 64,
+      "status": "PASS",
+      "detail": "Accuracy and macro-F1 cells cross-checked against the independently recomputed summary."
+    },
+    {
+      "check": "rendered_figure_pairs",
+      "expected": 10,
+      "observed": 10,
+      "status": "PASS",
+      "detail": "Each PNG opened and its corresponding vector SVG checked."
+    }
+  ]
+}

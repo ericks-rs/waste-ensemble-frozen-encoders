@@ -1,0 +1,22 @@
+# Runtime used for every run (Python 3.10.20, Windows 11, NVIDIA GeForce RTX 5080 Laptop GPU).
+# torch, torchvision, timm, numpy, scipy, scikit-learn and pillow are the versions recorded in
+# reports/extended_v3_nine_models_audited/experiment_config.json at run time.
+# pandas, matplotlib, ImageHash, safetensors and huggingface_hub are the versions installed in
+# the same conda environment and were not written to the run record.
+#
+# GPU: torch/torchvision are CUDA 12.8 builds (needed for Blackwell, sm_120). Install them first:
+#   pip install torch==2.8.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cu128
+# then install the rest with: pip install -r requirements.txt
+
+torch==2.8.0           # +cu128 build (see note above)
+torchvision==0.23.0    # +cu128 build (see note above)
+timm==1.0.27
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+pillow==12.2.0
+pandas==2.3.3
+matplotlib==3.10.9
+ImageHash==4.3.2
+safetensors==0.8.0
+huggingface_hub==1.22.0

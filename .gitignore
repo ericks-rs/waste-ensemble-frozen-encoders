@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Datasets: download separately (see data/README.md). Only the two row-order manifests are tracked.
+data/*
+!data/README.md
+!data/folds.csv
+!data/realwaste/
+data/realwaste/*
+!data/realwaste/folds.csv
+
+# Checkpoints and large arrays
+weights/
+**/weights/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.npy
+**/features/
+raw_probabilities.npz
+*.csv.gz
+*.zip
+
+# Generated outputs
+figures/
+reports/*/delivery/
+*.log
+*.tmp
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

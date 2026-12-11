@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+title: "Code and results for: When Does Ensembling Help? An Empirical Study of Frozen Pretrained Vision Models for Waste Image Classification"
+license: MIT
+authors:
+  - family-names: "Darmayantie"
+    given-names: "Astie"
+    affiliation: "Gunadarma University"
+    orcid: "https://orcid.org/0009-0001-1622-4741"
+  - family-names: "Swedia"
+    given-names: "Ericks Rachmat"
+    affiliation: "Gunadarma University"
+    orcid: "https://orcid.org/0000-0002-9436-0300"
+  - family-names: "Saputra"
+    given-names: "Guntur Eka"
+    affiliation: "Gunadarma University"
+    orcid: "https://orcid.org/0000-0001-8492-3686"
+  - family-names: "Mujahidin"
+    given-names: "Maulana"
+    affiliation: "Gunadarma University"
+  - family-names: "Mintarsih"
+    given-names: "Nani"
+    affiliation: "Gunadarma University"
+repository-code: "https://github.com/ericks-rs/waste-ensemble-frozen-encoders"
+preferred-citation:
+  type: article
+  title: "When Does Ensembling Help? An Empirical Study of Frozen Pretrained Vision Models for Waste Image Classification"
+  authors:
+    - family-names: "Darmayantie"
+      given-names: "Astie"
+    - family-names: "Swedia"
+      given-names: "Ericks Rachmat"
+    - family-names: "Saputra"
+      given-names: "Guntur Eka"
+    - family-names: "Mujahidin"
+      given-names: "Maulana"
+    - family-names: "Mintarsih"
+      given-names: "Nani"
+  journal: "IEEE Access"
+  year: 2026
+  notes: "Submitted, under review."

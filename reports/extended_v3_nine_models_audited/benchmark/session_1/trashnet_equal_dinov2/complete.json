@@ -1,0 +1,19 @@
+{
+  "dataset": "trashnet",
+  "members": [
+    "dinov2"
+  ],
+  "method": "equal",
+  "label": "dinov2",
+  "session": 1,
+  "order": 20,
+  "params": 85731078,
+  "heads": 6150,
+  "peak_bytes": 363475968,
+  "resident_bytes": 351450624,
+  "stack_parameters": 0,
+  "telemetry_before": "NVIDIA GeForce RTX 5080 Laptop GPU, 610.47, 64, 232 MHz, P4",
+  "telemetry_after": "NVIDIA GeForce RTX 5080 Laptop GPU, 610.47, 67, 2662 MHz, P0",
+  "matching": 18,
+  "checked": 18
+}

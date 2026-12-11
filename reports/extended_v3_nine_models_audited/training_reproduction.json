@@ -1,0 +1,22 @@
+[
+  {
+    "dataset": "trashnet",
+    "model": "convnext",
+    "seed": 42,
+    "outer": 0,
+    "stage": "outer",
+    "epoch": 23,
+    "rows": 505,
+    "max_abs_difference": 0.0
+  },
+  {
+    "dataset": "realwaste",
+    "model": "clip",
+    "seed": 45,
+    "outer": 2,
+    "stage": "inner_0",
+    "epoch": 20,
+    "rows": 951,
+    "max_abs_difference": 0.0
+  }
+]

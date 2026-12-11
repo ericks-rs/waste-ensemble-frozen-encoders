@@ -1,0 +1,20 @@
+{
+  "blocks": 102,
+  "sessions": 3,
+  "stage_measurements": 81600,
+  "comparisons": 2295,
+  "matching": 2294,
+  "mismatch_cases": [
+    {
+      "dataset": "realwaste",
+      "row": 4712,
+      "image": "Vegetation/Vegetation_63.jpg",
+      "method": "equal",
+      "label": "dinov3",
+      "batch_one": 4,
+      "cached_reference": 8,
+      "original_batch_replay": 8,
+      "max_feature_delta": 0
+    }
+  ]
+}

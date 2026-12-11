@@ -1,0 +1,9 @@
+scope,variable,rho,defined,observations
+pairs,overlap,-0.7500000559601736,True,36
+pairs,jaccard,0.13880127592412728,True,36
+pairs,double_fault,0.20108241491810025,True,36
+pairs,disagreement,0.08576396040347906,True,36
+all_subsets,overlap,-0.5349236407888888,True,502
+all_subsets,jaccard,0.1303406855399785,True,502
+all_subsets,double_fault,0.012585006632213321,True,502
+all_subsets,disagreement,-0.07419738511793225,True,502
