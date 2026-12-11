@@ -1,6 +1,6 @@
 # When Does Ensembling Help? Frozen Pretrained Vision Models for Waste Image Classification
 
-[![Status: submitted to IEEE Access](https://img.shields.io/badge/Status-Submitted%20to%20IEEE%20Access-lightgrey)](#citation)
+[![Status: manuscript in preparation](https://img.shields.io/badge/Status-Manuscript%20in%20preparation-lightgrey)](#citation)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 [![Python 3.10](https://img.shields.io/badge/Python-3.10-3776AB)](requirements.txt)
 [![PyTorch 2.8.0](https://img.shields.io/badge/PyTorch-2.8.0-EE4C2C)](requirements.txt)
@@ -12,7 +12,7 @@
 ![Maulana Mujahidin](https://img.shields.io/badge/Maulana%20Mujahidin-5C2D91)<br>
 ![Nani Mintarsih](https://img.shields.io/badge/Nani%20Mintarsih-5C2D91)
 
-Reproducibility code for the paper **"When Does Ensembling Help? An Empirical Study of Frozen Pretrained Vision Models for Waste Image Classification"** (submitted to IEEE Access).
+Reproducibility code for the paper **"When Does Ensembling Help? An Empirical Study of Frozen Pretrained Vision Models for Waste Image Classification"** (manuscript in preparation for IEEE Access).
 
 This repository contains the code, configurations, random seeds, per-seed results, and analysis scripts that reproduce every table and figure in the paper. The images (TrashNet and RealWaste), the nine pretrained checkpoints, the cached feature arrays, and the trained classification heads are not tracked here. See [Datasets](#datasets) and [Checkpoints](#checkpoints).
 
@@ -188,7 +188,7 @@ The heads are trained with fixed seeds. Two representative folds were retrained 
 | Fig. 9 | `measured_pareto.csv`, `latency_summary.csv`, `performance_summary.csv` | `code/figure/fig09.py` |
 | Supplementary Figs. S1 to S7 | see `code/figure/figS01.py` to `figS07.py` | `code/figure/` |
 
-Table numbers follow the submitted manuscript and may shift in the final version. Differences between values are computed from unrounded results and then rounded once, so they can differ by 0.01 from the difference of two printed table values.
+Table numbers follow the current manuscript and may shift in the final version. Differences between values are computed from unrounded results and then rounded once, so they can differ by 0.01 from the difference of two printed table values.
 
 ## Citation
 
@@ -197,7 +197,7 @@ If you use this code, please cite the paper. A BibTeX entry will be added once t
 ```
 Astie Darmayantie, Ericks Rachmat Swedia, Guntur Eka Saputra, Maulana Mujahidin, and Nani Mintarsih,
 "When Does Ensembling Help? An Empirical Study of Frozen Pretrained Vision Models for Waste Image
-Classification," submitted to IEEE Access, 2026.
+Classification," manuscript in preparation for IEEE Access, 2026.
 ```
 
 ## License
