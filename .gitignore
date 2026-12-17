@@ -16,6 +16,7 @@ weights/
 *.safetensors
 *.bin
 *.pt
+!reports/*/*/seed_*/*/outer_*/*.pt
 *.pth
 *.npy
 **/features/

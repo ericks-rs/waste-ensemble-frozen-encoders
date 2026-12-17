@@ -16,7 +16,7 @@
 
 Reproducibility code for the paper **"When Does Ensembling Help? An Empirical Study of Frozen Pretrained Vision Models for Waste Image Classification"** (manuscript in preparation for IEEE Access).
 
-This repository contains the code, configurations, random seeds, per-seed results, and analysis scripts that reproduce every table and figure in the paper. The images (TrashNet and RealWaste), the nine pretrained checkpoints, the cached feature arrays, and the trained classification heads are not tracked here. See [Datasets](#datasets) and [Checkpoints](#checkpoints).
+This repository contains the code, configurations, random seeds, per-seed results, and analysis scripts that reproduce every table and figure in the paper. The trained classification heads are included. The images (TrashNet and RealWaste), the nine pretrained checkpoints and the cached feature arrays are not tracked here. See [Datasets](#datasets) and [Checkpoints](#checkpoints).
 
 ## What the study does
 
@@ -55,6 +55,7 @@ The layout mirrors the original project, so the pipeline scripts run without pat
 │   ├── checkpoint_registry.csv             # nine checkpoints + SHA-256
 │   ├── repeated_*.csv, *_summary.csv, ...  # aggregate results (source of the tables)
 │   ├── trashnet/seed_<s>/, realwaste/seed_<s>/   # per-seed manifests, metrics, predictions
+│   │   └── <model>/outer_<k>/                # trained heads (.pt) and their standardization (.npz)
 │   ├── benchmark/                          # raw latency and memory measurements, three sessions
 │   ├── freeze_manifest.csv, FREEZE.json    # SHA-256 ledger of the complete release
 ├── code/figure/                            # paper figures (fig01.py ... figS07.py)
@@ -62,13 +63,14 @@ The layout mirrors the original project, so the pipeline scripts run without pat
 │   ├── verify_release.py                   # check committed release files against the ledger
 │   ├── stripped_code.csv                   # ledger and committed hashes of the eleven edited scripts
 │   ├── table_individual.py                 # rebuild the individual-model table from the CSVs
+│   ├── load_head.py                        # load a trained head and predict from encoder features
 │   └── fetch_checkpoints.py                # download the nine checkpoints and check SHA-256
 ├── requirements.txt
 ├── CITATION.cff
 └── LICENSE
 ```
 
-The per-seed folders keep the fold manifests, every reported class decision (`predictions.npz`), confusion matrices, aggregation weights and stacker parameters, and the per-subset, per-fold, per-class and calibration-bin metrics. The model sub-folders with trained heads, the raw probability arrays (`raw_probabilities.npz`) and the feature caches are part of the full release, which is about 470 MB, and are listed in `freeze_manifest.csv` but not included here.
+The per-seed folders keep the fold manifests, every reported class decision (`predictions.npz`), confusion matrices, aggregation weights and stacker parameters, and the per-subset, per-fold, per-class and calibration-bin metrics. The model sub-folders hold the trained heads, described in [Trained heads](#trained-heads). The raw probability arrays (`raw_probabilities.npz`) and the feature caches are part of the full release and are listed in `freeze_manifest.csv` but not included here.
 
 ## Setup
 
@@ -104,7 +106,25 @@ python tools/fetch_checkpoints.py
 
 The script prints whether each downloaded file matches the SHA-256 in `checkpoint_registry.csv`. Hugging Face repositories can be updated after our run, so a mismatch means the current file is not the one we used. Some checkpoints may require accepting the model licence on Hugging Face first.
 
-The trained classification heads, feature caches and per-run logs are available from the corresponding author on reasonable request.
+The feature caches and per-run logs are available from the corresponding author on reasonable request.
+
+## Trained heads
+
+Every head trained in the study is committed, 2,250 in total: two datasets, five seeds, nine models, five outer folds, and for each outer fold one outer head and four inner heads. Each head sits in `reports/extended_v3_nine_models_audited/<dataset>/seed_<s>/<model>/outer_<k>/` as a pair of files.
+
+| File | Contents |
+|---|---|
+| `outer.pt`, `inner_<h>.pt` | `state_dict` of `nn.Sequential(nn.LayerNorm(d), nn.Linear(d, classes))`, where `d` is the feature dimension of the encoder |
+| `outer.npz`, `inner_<h>.npz` | `mean` and `scale` used to standardize the features before the head, the fold rows the head predicted (`rows`) and the predicted probabilities (`prob`) |
+| `complete.json` | for each head, the epoch count chosen by early stopping, the folds used for training and the fold it predicted |
+
+The `outer` head of outer fold `k` was trained on the other four folds and predicts fold `k`. The `inner_<h>` heads feed nested member selection and never see fold `k`.
+
+```bash
+python tools/load_head.py --dataset realwaste --model dinov2 --seed 44 --outer 3
+```
+
+`load_head(dataset, seed, model, outer)` returns the head with its `mean` and `scale`, and `predict(head, mean, scale, features)` returns class probabilities for pooled features from the matching encoder. Class order follows the sorted class labels in `data/folds.csv` and `data/realwaste/folds.csv`. Before committing, we fed the cached features of every head's predicted rows through all 2,250 heads on CPU. The largest difference from the stored `prob` arrays was 2.2e-6.
 
 ## Verifying the committed release
 

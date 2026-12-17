@@ -1,0 +1,85 @@
+{
+  "seed": 46,
+  "outer": 3,
+  "cache_sha256": "bc93aae4ce27e7827688f89a78e00f8f1d5a7ce34d96774c9a688e4b7f1f3b81",
+  "manifest_sha256": "c5ec6039e41330468851587e7fa46db16f46fb02c879fdbc9e2cd3660eacc087",
+  "fits": [
+    {
+      "stage": "outer",
+      "epoch": 23,
+      "held": 3,
+      "tune": 4,
+      "fit_folds": [
+        0,
+        1,
+        2
+      ],
+      "refit_folds": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "stage": "inner_0",
+      "epoch": 30,
+      "held": 0,
+      "tune": 1,
+      "fit_folds": [
+        2,
+        4
+      ],
+      "refit_folds": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "stage": "inner_1",
+      "epoch": 20,
+      "held": 1,
+      "tune": 2,
+      "fit_folds": [
+        0,
+        4
+      ],
+      "refit_folds": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "stage": "inner_2",
+      "epoch": 9,
+      "held": 2,
+      "tune": 4,
+      "fit_folds": [
+        0,
+        1
+      ],
+      "refit_folds": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "stage": "inner_4",
+      "epoch": 34,
+      "held": 4,
+      "tune": 0,
+      "fit_folds": [
+        1,
+        2
+      ],
+      "refit_folds": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}
