@@ -106,7 +106,7 @@ python tools/fetch_checkpoints.py
 
 The script prints whether each downloaded file matches the SHA-256 in `checkpoint_registry.csv`. Hugging Face repositories can be updated after our run, so a mismatch means the current file is not the one we used. Some checkpoints may require accepting the model licence on Hugging Face first.
 
-The feature caches and per-run logs are available from the corresponding author on reasonable request.
+The cached features are not included because they can be regenerated from these checkpoints with `reports/extended_v3_nine_models_audited/code/features.py`.
 
 ## Trained heads
 
